@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="150dp">
+
+        <!-- Imagen del mes -->
+        <ImageView
+            android:id="@+id/imgMes"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop" />
+
+        <!-- Texto encima de la imagen -->
+        <TextView
+            android:id="@+id/txtMes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Octubre 2025"
+            android:textStyle="bold"
+            android:background="@drawable/ic_circle"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:padding="8dp"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center|top" />
+
+    </FrameLayout>
+    <!-- Lista de semanas -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvSemanas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:nestedScrollingEnabled="false"/>
+</LinearLayout>
